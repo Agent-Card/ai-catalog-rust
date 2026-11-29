@@ -60,7 +60,7 @@ mod tests {
     fn sample() -> super::AiCatalog {
         parse_str(
             r#"{
-                "specVersion": "1.0",
+                "specVersion": "0.9",
                 "entries": [
                     {
                         "identifier": "urn:example:agent:finance-v1",
@@ -89,7 +89,7 @@ mod tests {
         ))
         .expect("fixture should parse");
 
-        assert_eq!(catalog.spec_version, "1.0");
+        assert_eq!(catalog.spec_version, "0.9");
         assert!(!catalog.entries.is_empty());
     }
 
