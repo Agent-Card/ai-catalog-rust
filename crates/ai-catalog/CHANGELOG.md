@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.0](https://github.com/Agent-Card/ai-catalog-rust/compare/ai-catalog-v0.4.0...ai-catalog-v0.9.0) - 2026-11-30
+
+### Added
+
+- [**breaking**] align with AI Catalog spec v0.9.0 ([#69](https://github.com/Agent-Card/ai-catalog-rust/pull/69))
+
 ## [0.4.0](https://github.com/Agent-Card/ai-catalog-rust/compare/ai-catalog-v0.3.0...ai-catalog-v0.4.0) - 2026-11-05
 
 ### Added
