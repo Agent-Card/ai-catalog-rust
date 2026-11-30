@@ -1,40 +1,40 @@
 {
-  "specVersion": "1.0",
+  "specVersion": "0.9",
   "entries": [
     {
       "identifier": "urn:example:nested",
       "displayName": "Nested",
       "type": "application/ai-catalog+json",
       "data": {
-        "specVersion": "1.0",
+        "specVersion": "0.9",
         "entries": [
           {
             "identifier": "urn:example:nested",
             "displayName": "Nested",
             "type": "application/ai-catalog+json",
             "data": {
-              "specVersion": "1.0",
+              "specVersion": "0.9",
               "entries": [
                 {
                   "identifier": "urn:example:nested",
                   "displayName": "Nested",
                   "type": "application/ai-catalog+json",
                   "data": {
-                    "specVersion": "1.0",
+                    "specVersion": "0.9",
                     "entries": [
                       {
                         "identifier": "urn:example:nested",
                         "displayName": "Nested",
                         "type": "application/ai-catalog+json",
                         "data": {
-                          "specVersion": "1.0",
+                          "specVersion": "0.9",
                           "entries": [
                             {
                               "identifier": "urn:example:nested",
                               "displayName": "Nested",
                               "type": "application/ai-catalog+json",
                               "data": {
-                                "specVersion": "1.0",
+                                "specVersion": "0.9",
                                 "entries": [
                                   {
                                     "identifier": "urn:example:leaf",
