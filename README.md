@@ -54,7 +54,7 @@ for entry in catalog.search("finance") {
     println!("{}", entry.identifier);
 }
 
-let entry = catalog.get_by_id("urn:air:example.com:agent:finance");
+let entry = catalog.get_by_id("urn:air:example.com:finance:agent");
 ```
 
 Validate a document and report its conformance level. Signatures are not
