@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.5.0](https://github.com/Agent-Card/ai-catalog-rust/compare/ai-catalog-discover-v0.4.0...ai-catalog-discover-v0.5.0) - 2026-11-30
+## [0.9.0](https://github.com/Agent-Card/ai-catalog-rust/compare/ai-catalog-discover-v0.4.0...ai-catalog-discover-v0.9.0) - 2026-11-30
 
 ### Added
 
