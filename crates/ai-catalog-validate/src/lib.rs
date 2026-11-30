@@ -401,7 +401,7 @@ impl Validator {
             self.error(
                 Code::SpecVersion,
                 path,
-                format!("specVersion must be in Major.Minor format (e.g., '1.0'), found {spec_version:?}"),
+                format!("specVersion must be in Major.Minor format (e.g., '0.9'), found {spec_version:?}"),
             );
             return;
         };

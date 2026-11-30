@@ -939,7 +939,7 @@ mod tests {
     };
 
     const INLINE: &str = r#"{
-        "specVersion": "1.0",
+        "specVersion": "0.9",
         "entries": [{
             "identifier": "urn:example:inline",
             "type": "application/json",
@@ -1085,7 +1085,7 @@ mod tests {
     #[test]
     fn rejects_entry_without_content() {
         let catalog = parse_str(
-            r#"{"specVersion":"1.0","entries":[{"identifier":"urn:example:empty","type":"application/json"}]}"#,
+            r#"{"specVersion":"0.9","entries":[{"identifier":"urn:example:empty","type":"application/json"}]}"#,
         )
         .expect("parses");
 
