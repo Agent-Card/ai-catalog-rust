@@ -15,7 +15,7 @@ use sha2::{Digest, Sha256};
 use time::OffsetDateTime;
 use time::format_description::well_known::Rfc3339;
 
-const ID: &str = "urn:air:acme.com:agent:billing";
+const ID: &str = "urn:air:acme.com:billing:agent";
 const TYPE: &str = "application/a2a-agent-card+json";
 const ARTIFACT: &[u8] = br#"{"name":"billing"}"#;
 const NOW: &str = "2026-10-01T00:00:00Z";
@@ -126,7 +126,7 @@ impl Site {
 
 fn catalog(manifests: Vec<Value>) -> Value {
     json!({
-        "specVersion": "1.0",
+        "specVersion": "0.9",
         "host": {"displayName": "Acme"},
         "entries": [{
             "identifier": ID,

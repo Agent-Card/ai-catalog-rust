@@ -236,6 +236,7 @@ fn limits_nesting_depth() {
 #[test]
 fn checks_the_spec_version() {
     let cases = [
+        ("0.9", true),
         ("1.0", true),
         ("1.7", true),
         ("", false),
