@@ -29,7 +29,7 @@ cargo add ai-catalog ai-catalog-validate ai-catalog-trust ai-catalog-discover
 
 ## Spec version and identifiers
 
-The crates implement AI Catalog spec v0.9, a release candidate for v1.0.
+The crates implement AI Catalog spec v0.9, a release candidate for v1.0. See `COMPATIBILITY.md` for which SDK version targets which spec revision.
 
 - Write `"specVersion": "0.9"` in catalogs you produce. v0.9 is not an alias for v1.0.
 - `validate` accepts major versions up to 1, so both `"0.9"` and `"1.0"` pass, and rejects higher majors.
