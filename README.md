@@ -8,6 +8,7 @@ Rust libraries for the [AI Catalog specification](https://ai-catalog.io/).
 |---|---|
 | Specification | <https://ai-catalog.io/> |
 | Upstream repository | <https://github.com/Agent-Card/ai-catalog> |
+| SDK/spec compatibility | [COMPATIBILITY.md](COMPATIBILITY.md) |
 | Command-line tool | <https://github.com/Agent-Card/ai-catalog-cli> |
 
 ## Workspace
